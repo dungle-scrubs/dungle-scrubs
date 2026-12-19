@@ -19,6 +19,7 @@ Software engineer in Chiang Mai, Thailand.
 | Keep my own ratings for each model | [Model Registry](https://github.com/dungle-scrubs/model-registry) |
 | Choose a model for the next job | [Model Router](https://github.com/dungle-scrubs/model-router) |
 | Compare token usage across Claude Code and Codex | [Token Meter](https://github.com/dungle-scrubs/token-meter-cli) |
+| Compare a local model with simple rules on 12 operational tasks | [Local Model Evals](https://github.com/dungle-scrubs/local-model-evals-cli) |
 
 ## More tools
 
