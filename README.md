@@ -1,83 +1,41 @@
 # Kevin Frilot
 
-Tools I use every day, and prototypes I'm having fun with.
+Software engineer in Chiang Mai, Thailand.
 
-## Documentation
+## What are you trying to do?
 
-- **[Framecraft](https://github.com/dungle-scrubs/framecraft-cli)** lets you
-  change a crop, move an arrow or rewrite a callout in a JSON recipe and
-  render the screenshot again without retaking it.
+| I want to… | Try |
+| --- | --- |
+| Revise a screenshot without retaking it | [Framecraft](https://github.com/dungle-scrubs/framecraft-cli) |
+| Read a video transcript alongside key frames | [Distill](https://github.com/dungle-scrubs/distill) |
+| Give feedback on an agent’s draft | [Lucid](https://github.com/dungle-scrubs/lucid) |
+| Ask a Mac user a question from a script | [Ask Away](https://github.com/dungle-scrubs/ask-away) |
+| Check the sources behind a report | [Deep Research](https://github.com/dungle-scrubs/deep-research) |
+| Switch coding agents without rewriting a script | [HCN](https://github.com/dungle-scrubs/harness-cli-normalizer) |
+| Compare answers from a panel of agents | [Fusion Panel](https://github.com/dungle-scrubs/fusion-panel) |
+| Keep my own ratings for each model | [Model Registry](https://github.com/dungle-scrubs/model-registry) |
+| Choose a model for the next job | [Model Router](https://github.com/dungle-scrubs/model-router) |
 
-## Agent infrastructure
+## More tools
 
-- **[tether](https://github.com/dungle-scrubs/tether)** - a coordination
-  service for durable agent sessions. One replayable append-only event stream
-  for participants, tasks, approvals and external client bindings. Tether holds
-  no intelligence of its own; participants can be language models, plain
-  deterministic scripts, or any mix.
-- **[HCN](https://github.com/dungle-scrubs/harness-cli-normalizer)** lets one
-  script run any of seven coding agents with the same options and read the
-  results as a single event stream.
-- **[Model Registry](https://github.com/dungle-scrubs/model-registry)** keeps
-  model ratings in one file. **[Model Router](https://github.com/dungle-scrubs/model-router)**
-  uses them to rank models for a task, taking privacy and stakes into account.
-- **[Fusion Panel](https://github.com/dungle-scrubs/fusion-panel)** records how
-  a panel of agents reached a decision and where they disagreed.
-
-## Agent tools
-
-- **[Deep Research](https://github.com/dungle-scrubs/deep-research)** fetches
-  cited pages and records the evidence behind each claim in a report.
-- **[lucid](https://github.com/dungle-scrubs/lucid)** - an agent-agnostic
-  artifact explorer with batch interactions. Your agent writes a plan as an
-  HTML document, you mark up as many places as it needs, and every note comes
-  back at once as located feedback. Building golden eval sets becomes a side
-  effect of reviewing.
-- **[source-recall](https://github.com/dungle-scrubs/source-recall)** -
-  semantic code search, built to be called by an agent. Tree-sitter parsing,
-  hybrid keyword and vector retrieval, and embedding on a local model.
-- **[distill](https://github.com/dungle-scrubs/distill)** - turns a video into
-  a reading: the full transcript plus the keyframes worth looking at, their
-  on-screen text extracted, in one self-contained markdown file.
-- **[browser-tools](https://github.com/dungle-scrubs/browser-tools)** - browser
-  automation and debugging from the command line, with persistent named Chrome
-  sessions, CDP profiling, and anti-detect browsing for bot-protected sites.
-- **[web-search](https://github.com/dungle-scrubs/web-search)** - normalized
-  web search for agents and research tools. Brave with a Google fallback, one
-  uniform result shape, and no synthesis: grounding belongs in the layer above.
-- **[scraper](https://github.com/dungle-scrubs/scraper)** - returns any page as
-  clean markdown, detects bot walls and challenge pages, and falls back to Jina
-  Reader when the headless browser is blocked.
-
-## macOS
-
-- **[Ask Away](https://github.com/dungle-scrubs/ask-away)** lets a script
-  ask a question in a native Mac dialog and read the answer on stdout.
-- **[aerospace-invader](https://github.com/dungle-scrubs/aerospace-invader)** -
-  a workspace navigator and on-screen display for the AeroSpace tiling window
-  manager. Cycle non-empty workspaces from the keyboard, expand the pill bar
-  into a grid, and drag to reorder.
-- **[opchain](https://github.com/dungle-scrubs/opchain)** - keeps 1Password
-  service-account tokens in the Keychain and injects them directly into `op`
-  child processes. The shell environment, and anything reading it, never sees
-  the token.
+| I want to… | Try |
+| --- | --- |
+| Search a codebase by meaning or keyword | [Source Recall](https://github.com/dungle-scrubs/source-recall) |
+| Debug a browser session from the terminal | [Browser Tools](https://github.com/dungle-scrubs/browser-tools) |
+| Get search results in one format | [Web Search](https://github.com/dungle-scrubs/web-search) |
+| Turn a web page into Markdown | [Scraper](https://github.com/dungle-scrubs/scraper) |
+| Resume an agent session from its event history | [Tether](https://github.com/dungle-scrubs/tether) |
+| Switch between occupied AeroSpace workspaces | [AeroSpace Invader](https://github.com/dungle-scrubs/aerospace-invader) |
+| Run the 1Password CLI with a token from Keychain | [Opchain](https://github.com/dungle-scrubs/opchain) |
 
 ## Experiments
 
-- **[Popeye](https://github.com/dungle-scrubs/popeye)** is a headless coding
-  agent. Plugins supply its tools, including file access and shell commands.
-- **[Nimoy](https://github.com/dungle-scrubs/nimoy)** is a Mac calculator
-  notebook that shows results as you type, including unit conversions. Archived.
-- **[belay](https://github.com/dungle-scrubs/belay)** - a full coding agent
-  that runs in the browser instead of a terminal, several sessions at once,
-  with Tether underneath.
+- **[Popeye](https://github.com/dungle-scrubs/popeye)** · A headless coding agent whose plugins decide what it can do.
+- **[Nimoy](https://github.com/dungle-scrubs/nimoy)** · A Mac notebook that calculates as you type. Archived.
+- **[Belay](https://github.com/dungle-scrubs/belay)** runs several coding sessions in one browser workspace.
 
 ## Archived
 
-- **[tallow](https://github.com/dungle-scrubs/tallow)** - a coding agent you
-  drive from the terminal or embed as a library, plus an opinionated collection
-  of pi extensions. No longer maintained.
+[Tallow](https://github.com/dungle-scrubs/tallow) is a terminal coding agent and a library built on Pi.
 
----
-
-[kevinfrilot.com](https://kevinfrilot.com)
+[Work and contact](https://kevinfrilot.com)
