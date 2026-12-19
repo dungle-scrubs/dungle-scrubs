@@ -2,6 +2,12 @@
 
 Tools I use every day, and prototypes I'm having fun with.
 
+## Documentation
+
+- **[Framecraft](https://github.com/dungle-scrubs/framecraft-cli)** lets you
+  change a crop, move an arrow or rewrite a callout in a JSON recipe and
+  render the screenshot again without retaking it.
+
 ## Agent infrastructure
 
 - **[tether](https://github.com/dungle-scrubs/tether)** - a coordination
