@@ -11,6 +11,7 @@ Software engineer in Chiang Mai, Thailand.
 | Give feedback on an agent’s draft | [Lucid](https://github.com/dungle-scrubs/lucid) |
 | Ask a Mac user a question from a script | [Ask Away](https://github.com/dungle-scrubs/ask-away) |
 | Find out which process keeps writing to disk on my Mac | [Caretaker](https://github.com/dungle-scrubs/caretaker-macos) |
+| Preview and apply changes to one Mac background service | [svcs](https://github.com/dungle-scrubs/svcs-macos) |
 | Check the sources behind a report | [Deep Research](https://github.com/dungle-scrubs/deep-research) |
 | Switch coding agents without rewriting a script | [HCN](https://github.com/dungle-scrubs/harness-cli-normalizer) |
 | Compare answers from a panel of agents | [Fusion Panel](https://github.com/dungle-scrubs/fusion-panel) |
