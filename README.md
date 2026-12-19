@@ -8,6 +8,7 @@ Software engineer in Chiang Mai, Thailand.
 | --- | --- |
 | Have a coding agent annotate screenshots consistently | [Framecraft](https://github.com/dungle-scrubs/framecraft-cli) |
 | Read a video transcript alongside key frames | [Distill](https://github.com/dungle-scrubs/distill) |
+| Turn an iPhone Lock Screen voice note into Markdown on my Mac | [Quicknote](https://github.com/dungle-scrubs/quicknote-ios) |
 | Give feedback on an agent’s draft | [Lucid](https://github.com/dungle-scrubs/lucid) |
 | Ask a Mac user a question from a script | [Ask Away](https://github.com/dungle-scrubs/ask-away) |
 | Find out which process keeps writing to disk on my Mac | [Caretaker](https://github.com/dungle-scrubs/caretaker-macos) |
