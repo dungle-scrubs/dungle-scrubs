@@ -18,6 +18,7 @@ Software engineer in Chiang Mai, Thailand.
 | Compare answers from a panel of agents | [Fusion Panel](https://github.com/dungle-scrubs/fusion-panel) |
 | Keep my own ratings for each model | [Model Registry](https://github.com/dungle-scrubs/model-registry) |
 | Choose a model for the next job | [Model Router](https://github.com/dungle-scrubs/model-router) |
+| Compare token usage across Claude Code and Codex | [Token Meter](https://github.com/dungle-scrubs/token-meter-cli) |
 
 ## More tools
 
