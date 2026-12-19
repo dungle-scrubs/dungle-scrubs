@@ -6,7 +6,7 @@ Software engineer in Chiang Mai, Thailand.
 
 | I want to… | Try |
 | --- | --- |
-| Revise a screenshot without retaking it | [Framecraft](https://github.com/dungle-scrubs/framecraft-cli) |
+| Have a coding agent annotate screenshots consistently | [Framecraft](https://github.com/dungle-scrubs/framecraft-cli) |
 | Read a video transcript alongside key frames | [Distill](https://github.com/dungle-scrubs/distill) |
 | Give feedback on an agent’s draft | [Lucid](https://github.com/dungle-scrubs/lucid) |
 | Ask a Mac user a question from a script | [Ask Away](https://github.com/dungle-scrubs/ask-away) |
