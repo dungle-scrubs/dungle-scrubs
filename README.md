@@ -33,6 +33,7 @@ Software engineer in Chiang Mai, Thailand.
 | Resume an agent session from its event history | <img src="artwork/tether/icon.png" width="24" height="24" align="absmiddle" alt=""> [Tether](https://github.com/dungle-scrubs/tether) |
 | Switch between occupied AeroSpace workspaces | <img src="artwork/aerospace-invader/icon.png" width="24" height="24" align="absmiddle" alt=""> [AeroSpace Invader](https://github.com/dungle-scrubs/aerospace-invader) |
 | Run the 1Password CLI with a token from Keychain | <img src="artwork/opchain/icon.png" width="24" height="24" align="absmiddle" alt=""> [Opchain](https://github.com/dungle-scrubs/opchain) |
+| Let an app read and draft mail with no more mailbox access than it needs | <img src="artwork/email-kit/icon.png" width="24" height="24" align="absmiddle" alt=""> [Email](https://github.com/dungle-scrubs/email-kit) |
 
 ## Experiments
 
