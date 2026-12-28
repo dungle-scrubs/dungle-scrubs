@@ -35,6 +35,10 @@ Software engineer in Chiang Mai, Thailand.
 | Run the 1Password CLI with a token from Keychain | <img src="artwork/opchain/icon.png" width="24" height="24" align="absmiddle" alt=""> [Opchain](https://github.com/dungle-scrubs/opchain) |
 | Let an app read and draft mail with no more mailbox access than it needs | <img src="artwork/email-kit/icon.png" width="24" height="24" align="absmiddle" alt=""> [Email](https://github.com/dungle-scrubs/email-kit) |
 
+## T3 Code mods
+
+I keep an unofficial fork of [T3 Code](https://github.com/pingdotgg/t3code) with nine changes you can take one at a time, such as keyboard hints and group chat with guest models. Each has a screenshot and a diff in [the list of mods](https://github.com/dungle-scrubs/t3code/blob/main/MODS.md).
+
 ## Experiments
 
 - **<img src="artwork/popeye/icon.png" width="24" height="24" align="absmiddle" alt=""> [Popeye](https://github.com/dungle-scrubs/popeye)** · A headless coding agent whose plugins decide what it can do.
