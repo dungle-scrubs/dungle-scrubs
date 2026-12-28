@@ -37,7 +37,7 @@ Software engineer in Chiang Mai, Thailand.
 
 ## T3 Code mods
 
-I keep an unofficial fork of [T3 Code](https://github.com/pingdotgg/t3code) with nine changes you can take one at a time, such as keyboard hints and group chat with guest models. Each has a screenshot and a diff in [the list of mods](https://github.com/dungle-scrubs/t3code/blob/main/MODS.md).
+I keep an unofficial fork of [T3 Code](https://github.com/pingdotgg/t3code) with ten changes you can take one at a time, such as keyboard hints and group chat with guest models. Each has a screenshot and a diff in [the list of mods](https://github.com/dungle-scrubs/t3code/blob/main/MODS.md).
 
 ## Experiments
 
